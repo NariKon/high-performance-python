@@ -24,7 +24,7 @@ def calculate_z_serial_pure_python(maxiter: int, zs: list[complex], cs: list[com
     -----
     This implementation uses a pure Python loop and a divergence 
     threshold (bailout value) of 2.0. Because the magnitude $|z|$ is 
-    calculated as $\sqrt{x^2 + y^2}$, the condition `abs(z) < 2` is 
+    calculated as $sqrt{x^2 + y^2}$, the condition `abs(z) < 2` is 
     mathematically equivalent to $x^2 + y^2 < 4$.
     """
     output = [0] * len(zs)
